@@ -1,1 +1,323 @@
-ECHO is on.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>links</title>
+  <style>
+
+
+@media screen and (min-width: 412px) {
+ 
+body {
+      background: grey;
+    }
+    img {
+      border: 12px solid red;
+    }
+    a.hider {
+      display: none;
+    }
+    h2 {
+      color: white;
+      text-shadow: 1px 2px 2px #000;
+      font-size: 1.2rem;
+      margin-top: -.7rem;
+      margin-left: 2rem;
+      border-bottom: 2px solid #222;
+      visibility:visible;
+    }
+    ul#masterUrl {
+      z-index: 5 !important;
+      list-style: none;
+      max-height: 27rem;
+      width: 20.5rem;
+      overflow: hidden;
+      overflow-y: auto;
+      background: lightgrey;
+      background: linear-gradient(
+        123deg,
+        transparent,
+        lightgrey,
+        transparent,
+        grey,
+        transparent
+      );
+      background: linear-gradient(
+        to right,
+        transparent,
+        transparent,
+        dimgrey,
+        #222,
+        #111,
+        transparent
+      );
+      padding-top: 1.9rem;
+    }
+    ul::-webkit-scrollbar {
+      display: none;
+    }
+    li,
+    button {
+      cursor: pointer;
+    }
+    a,
+    button {
+      display: block;
+      font-size: 2rem;
+      text-decoration: none;
+      color: white;
+      text-shadow: 2px 2px 2px #000;
+      padding: 0.3rem;
+      margin: 0.4rem;
+      box-shadow: 2px 2px 2px #000;
+      width: 19rem;
+      border-radius: 25px;
+    }
+    .iframe {
+      position: fixed;
+      top: 0.1rem;
+      left: 0.2rem;
+      z-index: 1000;
+      width: 22rem;
+      height: 10rem;
+      border: 2px solid #000;
+      background: lightgrey;
+      font-size: 2.6rem;
+      text-align: center;
+      box-shadow: 1px 1px 0 #444;
+      padding-top: 5rem;
+    }
+    #container {
+      width: fit-content;
+      height: fit-content;
+      padding: 2.3rem 1rem;
+      margin: 1rem;
+
+      z-index: 3334;
+    }
+    .closer {
+      background: transparent;
+      color: white;
+      text-shadow: 2px 2px 2px #000;
+      font-size: 1.4rem;
+      width: 3.3rem;
+      height: 3.3rem;
+      border-radius: 25px;
+      z-index: 3334;
+      background: lightgrey;
+      text-align: center;
+      padding: 0.2rem 0.2rem;
+      padding-top: 0.9rem;
+      margin-top: -2.6rem;
+    }
+    hr {
+      margin-top: -1rem;
+    }
+    #config {
+      z-index: 2;
+      background: #00000036;
+      background-image: url("himo.jpg");
+      min-height: 30rem;
+      min-width: 27rem;
+      max-height: 30rem;
+      max-width: 27rem;
+      position: fixed;
+      margin-top: 1rem;
+      margin-right: 1rem;
+      right: 0;
+      top: 0;
+      opacity: 0.8;
+      border: 12px double grey;
+      button#closedbtn {
+        margin-top: -0.1rem;
+        width: 20px;
+        height: 20px;
+        color: grey;
+        border-radius: 0%;
+        background-color: transparent;
+        border: unset;
+        z-index: 2 !important;
+      }
+    }
+  
+
+}
+
+/* Targets almost all Oppo devices and other mobile phones */
+@media screen and (max-width: 480px) {
+  /* Styles for exact 412x915 viewport */
+   *{
+    display:none !important;
+    visibility:hidden !important;
+  }
+  body{
+    background-color: red;
+  }
+}
+
+
+
+
+  </style>
+</head>
+<body>
+  <body>
+    <h2 id="mastertitle">CHOOSE WEBSITES AND GO FOR MAGIC...</h2>
+    <!-- list of url -->
+    <ul id="masterUrl"></ul>
+    <hr />
+
+    <a href="https://www.youtube.com/watch?v=OIBIXYLJjsI" class="hider">node</a>
+
+
+    <a href="https://www.mongodb.com/try/download/community" class="hider"
+      >download mongodb</a
+    >
+    <a
+      href="https://egghead.io/lessons/nodejs-first-api-with-node-js-express-and-mongodb"
+      class="hider"
+      >first api nodejs</a
+    >
+    <a href="https://www.youtube.com/watch?v=LDB4uaJ87e0" class="hider"
+      >crash react</a
+    >
+    <a href="https://www.youtube.com/watch?v=9WTg3IJ90a8" class="hider"
+      >api react</a
+    >
+    <a href="https://www.youtube.com/watch?v=2JYT5f2isg4" class="hider"
+      >master http</a
+    >
+    <a href="https://www.youtube.com/watch?v=Jcs_2jNPgtE" class="hider"
+      >Learn MongoDB</a
+    >
+    <a href="https://www.youtube.com/watch?v=prVHU1fLR20" class="hider"
+      >Learn batch</a
+    >
+    <a href="https://www.youtube.com/watch?v=Rz2z2kiGei0" class="hider"
+      >GUI with batch</a
+    >
+    <a
+      href="https://www.google.com/search?sca_esv=7a5616cb16885fd8&sxsrf=APpeQnuR-iZtm2kIzpnB6CErxRZu2ryOkw:1785361751630&udm=7&fbs=ABfTbFW_LufRbBRM2Tktb1YY4RwWkonN-X2ZILoW2_ivrXBG1mP0ArDxSfmr1oHrs0QZF9wztDboo1nJ6qaQPUqN5uxsI7J7Snod-2rAC6fCdUYLWnbUGSgx1FHDEIsF7J5dxw5fk_dzkYB-aKVxwNTm5gnnaj66F1gd0kYn2ITbl9umEMRS7-YgqUiNt1DXoqeZWmtIgm7hmNishzu1iJX9YGOSp2kkQRV4q_57s1wlfJTKoNrn0LVbkTUSZtw-XI66fgUUImp-GmtC58brIEsSaOfJ4Op-4w&q=all+info+related+to+create+a+server+-client+website+with+code+in+nodejs&sa=X&ved=2ahUKEwiUm4Ho7viVAxV8XKQEHUzOOQIQtKgLegQIFxAB&biw=1366&bih=641&dpr=1#fpstate=ive&ip=1&vld=cid:3c0c1b6d,vid:EkQc-8uzxIA,st:0"
+      class="hider"
+      >WEBSITE...</a
+    >
+
+    <a href="https://www.youtube.com/watch?v=7FsWk1MJIl0" class="hider"
+      >Form Input Css</a
+    >
+    <a href="https://www.freeconvert.com/mp4-converter/" class="hider"
+      >convert to mp4
+    </a>
+    <a
+      href="https://drive.google.com/drive/folders/1Bmu9NV_grzSUWIohy4QyxU-epPzrhnS0"
+      class="hider"
+      >Drive to my files
+    </a>
+
+    <a href="https://www.programiz.com/python-programming/online-compiler/"
+      class="hider"  >Python on-compiler</a>
+
+    <a href="https://www.edutopia.org/" class="hider">Education-pedia</a>
+    <a href="https://www.youtube.com/watch?v=tRZGeaHPoaw" class="hider">Git World</a>
+
+    <a href="https://leonfurze.teachable.com/" class="hider">Teacher-pedia</a>
+
+    <a href="https://www.teachthought.com/" class="hider">Teacher-thoughts</a>
+
+    <a href="https://speakingclub.com/timetable/" class="hider">speaking-club</a>
+
+    <a href="https://www.youtube.com/watch?v=K3LZmBoxImw"   class="hider">Email Signature</a>
+
+    <a href="https://www.youtube.com/watch?v=q3IINRnmKfQ"   class="hider">Signature Email</a>
+
+    <a href="https://www.youtube.com/watch?v=IH4tog2DHt4"   class="hider">Grocery Store</a>
+
+    <a href="https://www.youtube.com/watch?v=IH4tog2DHt4"   class="hider">Grocery Store</a>
+
+    <a href="https://www.youtube.com/watch?v=0s-K4iDJwic&t=1603s"   class="hider">Lecture One..</a>
+
+    <a href="https://www.youtube.com/watch?v=RYWLSYWRGqA"   class="hider">Clone Any voice</a>
+    
+    <a href="https://www.youtube.com/watch?v=NBVEp6h8XyY&list=PL35B3EFC3D6CD1DF7&index=7"   class="hider">batch seven</a>
+
+    <a href="https://www.youtube.com/watch?v=Bt-ZMU91aiw"   class="hider">clone v</a>
+    <a href="https://noiz.ai/tts/creation"   class="hider"> clone v2</a>
+    <a href="https://www.youtube.com/watch?v=ZlR9AIhsSHA" class="hider"> Thks-given</a>
+    <a href="https://www.youtube.com/watch?v=aWUlrL6E_QU&list=PLjqqMkeHFt1E_lRi9nQvtmP9Od2JokI1J"   class="hider">Latin Session 1</a>
+    <a href="https://www.youtube.com/watch?v=3MR1himw7EM"   class="hider">Latin Session 2</a>
+    <a href="https://www.freeconvert.com/mp4-converter"   class="hider">convert to mp4</a>
+    <a href="https://www.tiktok.com/@nadine.t79/video/7657240807090556180?_r=1&_t=ZS-98oNDQfsCxs"   class="hider">shorts tiktok</a>
+    <a href="https://www.scribd.com/document/429693602/PORTAL-8A-WB-Final-With-Answers" class="hider">Grade 8 Answers</a>
+    <a href="https://www.youtube.com/watch?v=3wuMRPhSNd0" class="hider">Machine Language</a>
+        <a href="https://www.scribd.com/document/429693602/PORTAL-8A-WB-Final-With-Answers" class="hider">Grade 8 Answers</a>
+    <div id="container"></div>
+    <div id="config">
+      <button id="closedbtn">x</button>
+    </div>
+    <script>
+      const masterUrl = document.getElementById("masterUrl");
+      const alllinks = document.querySelectorAll("a");
+      const mastertitle =document.getElementById('mastertitle');
+      const btn1 = document.getElementById("btn1");
+      const btn2 = document.getElementById("btn2");
+      const btn3 = document.getElementById("btn3");
+      const container = document.getElementById("container");
+      const masterlink = document.createElement("a");
+
+      masterlink.href = "#";
+      masterlink.className = "iframe";
+
+      const allLinkedBtns = [
+      "btn1", "btn2", "btn3", "btn4", "btn5",
+      "btn6","btn7","btn8","btn9","btn10",
+      "btn11", "btn12", "btn13", "btn14", "btn15",
+      "btn16","btn17","btn18","btn19","btn20",
+      "btn21", "btn22", "btn23", "btn24", "btn25",
+    ];
+      const allLinks = [];
+
+      for (let index = 0; index < alllinks.length; index++) {
+        //const element = allLinkedBtns[index];
+        allLinks.push(alllinks[index].innerText);
+        const linktxt = allLinks[index];
+        const btn = document.createElement("button");
+        btn.id = allLinkedBtns[index];
+        btn.innerText = linktxt;
+        masterUrl.appendChild(btn);
+        btn.onclick = () => {
+          let close = document.createElement("button");
+          close.className = "closer";
+          close.innerText = "x";
+	  masterUrl.style.maxHeight="11"+"rem";
+	  mastertitle.style.visibility="hidden";
+          container.appendChild(close);
+          let txt = alllinks[index].href;
+          container.appendChild(masterlink);
+          masterlink.innerText = alllinks[index].innerText;
+          masterlink.addEventListener("click", () => {
+            window.open(
+              txt,
+              "newwindow",
+              "width=800,height=600,left=400,top=100",
+            );
+            return false;
+          });
+          close.addEventListener("click", () => {
+            container.removeChild(masterlink);
+            container.removeChild(close);
+            masterUrl.style.maxHeight="27"+"rem";
+	    mastertitle.style.visibility="visible";
+          });
+        };
+      }
+
+      const closedbtn2 = document.getElementById("closedbtn");
+      closedbtn2.onclick = () => {
+        closedbtn2.parentNode.style.display = "none";
+      };
+      
+    </script>
+ 
+</body>
+</html>
